@@ -1,0 +1,25 @@
+{{> layouts/header}}
+<!--content-->
+    {{# customer}}
+    <div class="mb-3">
+        <label class="form-label">계정 아이디</label>
+        <input type="text" name="cusId" class="form-control" readonly value="{{cusId}}">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">이름</label>
+        <input type="text" name="username" class="form-control" readonly value="{{username}}">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">전화번호</label>
+        <input type="text" name="phone" class="form-control" readonly value="{{phone}}">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">이메일</label>
+        <input type="text" name="email" class="form-control" readonly value="{{email}}">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">회원가입일</label>
+        <input type="text" name="createdAt" class="form-control" readonly value="{{createdAt}}">
+    </div>
+    {{/customer}}
+{{> layouts/footer}}

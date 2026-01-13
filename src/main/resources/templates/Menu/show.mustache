@@ -1,0 +1,23 @@
+{{> layouts/header}}
+<table class="table">
+    <thead>
+    <tr>
+        <th scope="col">Menu Id</th>
+        <th scope="col">Menu Name</th>
+        <th scope="col">Price</th>
+        <th scope="col">Explain</th>
+    </tr>
+    </thead>
+    <tbody>
+    {{#menu}}
+        <tr>
+            <th>{{menuId}}</th>
+            <td>{{menuName}}</td>
+            <td>{{price}}원</td>
+            <td>{{menuExplain}}</td>
+        </tr>
+    {{/menu}}
+    </tbody>
+</table>
+<a href="/Void_Cafe/menus">메뉴 목록으로 돌아가기</a>
+{{> layouts/footer}}
